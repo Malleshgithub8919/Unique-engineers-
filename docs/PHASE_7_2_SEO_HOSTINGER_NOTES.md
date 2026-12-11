@@ -32,10 +32,9 @@ Route-specific titles, descriptions, robots directives, Open Graph title/descrip
 | `/about` | About Unique Engineers \| Rajamahendravaram | Learn about Unique Engineers, a dairy farm equipment supplier based in Rajamahendravaram, Andhra Pradesh. | `index,follow` |
 | `/products` | Proposed Dairy Equipment Categories \| Unique Engineers | Explore proposed dairy equipment categories from Unique Engineers in Rajamahendravaram. Categories and current availability require confirmation. | `index,follow` |
 | `/services` | Proposed Dairy Equipment Services \| Unique Engineers | Explore proposed equipment service areas from Unique Engineers. Contact the team to confirm which services are offered and their scope. | `index,follow` |
-| `/gallery` | Dairy Equipment Gallery \| Unique Engineers | View illustrative dairy equipment and farm imagery. Images are not presented as Unique Engineers installations or customer projects. | `index,follow` |
-| `/blog` | Dairy Equipment Insights \| Unique Engineers | Browse proposed topics on dairy equipment and milking workflow planning. Drafts are subject to review before publication. | `index,follow` |
+| `/gallery` | Dairy Equipment Gallery \| Unique Engineers | View illustrative dairy processing equipment imagery. Images are not presented as Unique Engineers installations or customer projects. | `index,follow` |
+| `/blog` | Dairy Equipment Insights \| Unique Engineers | Browse proposed topics on dairy equipment. Drafts are subject to review before publication. | `index,follow` |
 | `/blog/dairy-equipment-planning` | Planning Dairy Equipment \| Unique Engineers | Proposed checklist of questions to consider before comparing dairy equipment. This draft is not confirmed company guidance. | `index,follow` |
-| `/blog/milking-workflow-planning` | Planning a Milking Workflow \| Unique Engineers | Proposed prompts for mapping a milking workflow before a supplier discussion. This draft is not a confirmed company installation. | `index,follow` |
 | `/contact` | Contact Unique Engineers \| Rajamahendravaram | Contact Unique Engineers in Rajamahendravaram, Andhra Pradesh, for dairy farm equipment enquiries by phone or WhatsApp. | `index,follow` |
 
 ### Canonical and social URL limits

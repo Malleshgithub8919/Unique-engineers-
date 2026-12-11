@@ -26,24 +26,6 @@ import './styles.css';
 
 const equipment = [
   {
-    name: 'Milking Machines',
-    description: 'Proposed category — equipment details and availability to be confirmed.',
-    category: 'Milking equipment',
-    image: '/images/milking-machine.jpg',
-    alt: 'Milking equipment in use on a dairy farm',
-    number: '01',
-    status: 'Proposed',
-  },
-  {
-    name: 'Milking Parlour Equipment',
-    description: 'Proposed category — equipment details and availability to be confirmed.',
-    category: 'Milking equipment',
-    image: '/images/milking-parlour.jpg',
-    alt: 'A cow connected to milking equipment',
-    number: '02',
-    status: 'Proposed',
-  },
-  {
     name: 'Bulk Milk Coolers',
     description: 'Proposed category — equipment details and availability to be confirmed.',
     category: 'Cooling equipment',
@@ -62,20 +44,11 @@ const equipment = [
     status: 'Proposed',
   },
   {
-    name: 'Cattle Feeding Equipment',
-    description: 'Proposed category — equipment details and availability to be confirmed.',
-    category: 'Farm equipment',
-    image: '/images/dairy-cattle.jpg',
-    alt: 'Dairy cattle at a farm feeding area',
-    number: '05',
-    status: 'Proposed',
-  },
-  {
     name: 'Dairy Farm Automation',
     description: 'Proposed category — equipment details and availability to be confirmed.',
     category: 'Automation',
-    image: '/images/milking-parlour.jpg',
-    alt: 'Milking equipment in use on a dairy farm',
+    image: '/images/gallery-equipment-07.webp',
+    alt: 'Stainless steel dairy processing machine with pumps, pipework, and a control panel',
     number: '06',
     status: 'Proposed',
   },
@@ -86,6 +59,96 @@ const equipment = [
     image: '/images/dairy-processing.jpg',
     alt: 'Stainless steel dairy processing equipment',
     number: '07',
+    status: 'Proposed',
+  },
+  {
+    name: 'Liquid Filling Machines',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Filling and packaging',
+    image: '/images/gallery-liquid-filling-machine.webp',
+    alt: 'Liquid filling machine filling bottles on a conveyor',
+    number: '08',
+    status: 'Proposed',
+  },
+  {
+    name: 'Semi-Automatic Filling Machines',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Filling and packaging',
+    image: '/images/gallery-semi-automatic-filler.webp',
+    alt: 'Semi-automatic volumetric filling machine for bottles',
+    number: '09',
+    status: 'Proposed',
+  },
+  {
+    name: 'Shrink Tunnel Machines',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Packaging equipment',
+    image: '/images/gallery-shrink-tunnel.webp',
+    alt: 'Stainless steel shrink tunnel with conveyor rollers',
+    number: '10',
+    status: 'Proposed',
+  },
+  {
+    name: 'Crate Washing Machines',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Cleaning equipment',
+    image: '/images/gallery-enclosed-washing-machine.webp',
+    alt: 'Enclosed stainless steel washing machine with conveyors and control panel',
+    number: '11',
+    status: 'Proposed',
+  },
+  {
+    name: 'Food Processing Line Equipment',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Processing equipment',
+    image: '/images/gallery-processing-line.webp',
+    alt: 'Stainless steel food processing line with conveyor and control panel',
+    number: '12',
+    status: 'Proposed',
+  },
+  {
+    name: 'Pneumatic Press Equipment',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Processing equipment',
+    image: '/images/gallery-pneumatic-press.webp',
+    alt: 'Multi-station pneumatic press equipment with a stainless steel work surface',
+    number: '13',
+    status: 'Proposed',
+  },
+  {
+    name: 'Sanitary Process Pumps',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Pumping equipment',
+    image: '/images/gallery-sanitary-pumps.webp',
+    alt: 'Stainless steel sanitary pumps',
+    number: '14',
+    status: 'Proposed',
+  },
+  {
+    name: 'Dairy Mixing Tanks',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Dairy processing',
+    image: '/images/gallery-agitator-mixing-tank.webp',
+    alt: 'Stainless steel dairy mixing tank with an agitator',
+    number: '15',
+    status: 'Proposed',
+  },
+  {
+    name: 'Screw Conveyor Systems',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Conveying equipment',
+    image: '/images/gallery-screw-conveyor.webp',
+    alt: 'Inclined stainless steel screw conveyor with a drive motor',
+    number: '16',
+    status: 'Proposed',
+  },
+  {
+    name: 'Inclined Conveyor Systems',
+    description: 'Proposed category — equipment details and availability to be confirmed.',
+    category: 'Conveying equipment',
+    image: '/images/gallery-incline-conveyor.webp',
+    alt: 'Inclined industrial conveyor with a blue frame and green belt',
+    number: '17',
     status: 'Proposed',
   },
 ];
@@ -100,12 +163,12 @@ const productCatalogueImageOverrides = {
     alt: 'Stainless steel bulk milk cooling tank with a control panel',
   },
   '06': {
-    image: '/images/gallery-equipment-07.webp',
-    alt: 'Stainless steel dairy processing machine with pumps, pipework, and a control panel',
+    image: '/images/gallery-enclosed-washing-machine.webp',
+    alt: 'Enclosed stainless steel washing machine with conveyors and control panel',
   },
   '07': {
-    image: '/images/gallery-equipment-06.webp',
-    alt: 'Stainless steel mixing vat with an overhead agitator',
+    image: '/images/gallery-agitator-mixing-tank.webp',
+    alt: 'Stainless steel dairy mixing tank with an agitator',
   },
 };
 
@@ -119,8 +182,8 @@ const homeFeaturedProducts = [
     name: 'Dairy Processing Machinery',
     description: 'Proposed category — details and availability to be confirmed.',
     category: 'Dairy processing',
-    image: '/images/home-product-dairy-processing.webp',
-    alt: 'Stainless steel dairy processing kettle with a mixing unit',
+    image: '/images/gallery-agitator-mixing-tank.webp',
+    alt: 'Stainless steel dairy mixing tank with an agitator',
     number: '01',
     status: 'Proposed',
   },
@@ -128,8 +191,8 @@ const homeFeaturedProducts = [
     name: 'Filling Machines',
     description: 'Proposed category — details and availability to be confirmed.',
     category: 'Filling and packaging',
-    image: '/images/home-product-filling-line.webp',
-    alt: 'Milk bottles moving through a stainless steel filling line',
+    image: '/images/gallery-liquid-filling-machine.webp',
+    alt: 'Liquid filling machine filling bottles on a conveyor',
     number: '02',
     status: 'Proposed',
   },
@@ -137,8 +200,8 @@ const homeFeaturedProducts = [
     name: 'Crate Washing Equipment',
     description: 'Proposed category — details and availability to be confirmed.',
     category: 'Dairy processing',
-    image: '/images/home-product-crate-washer.webp',
-    alt: 'Industrial crate washing equipment in a processing facility',
+    image: '/images/gallery-crate-washing-line.webp',
+    alt: 'Stainless steel industrial washing machine with a conveyor line',
     number: '03',
     status: 'Proposed',
   },
@@ -252,45 +315,45 @@ const proposedServiceCategories = [
 
 const galleryImages = [
   {
-    image: '/images/milking-machine.jpg',
-    alt: 'Milking equipment in use on a dairy farm',
-    label: 'Milking equipment',
-    className: 'gallery-tile--wide',
-  },
-  {
     image: '/images/dairy-processing.jpg',
     alt: 'Stainless steel dairy processing equipment',
     label: 'Dairy processing systems',
+    className: 'gallery-tile--wide',
+  },
+  {
+    image: '/images/home-gallery-pasteuriser.webp',
+    alt: 'Stainless steel milk pasteuriser and processing equipment',
+    label: 'Milk pasteuriser',
     className: '',
   },
   {
-    image: '/images/dairy-cattle.jpg',
-    alt: 'Dairy cattle in a farm barn',
-    label: 'Dairy farm environments',
+    image: '/images/gallery-equipment-06.webp',
+    alt: 'Stainless steel mixing vat with an overhead agitator',
+    label: 'Dairy mixing equipment',
     className: '',
   },
 ];
 
 const homeGalleryImages = [
   {
-    image: '/images/home-gallery-milk-cooler.webp',
-    alt: 'Stainless steel bulk milk cooler in a processing facility',
-    label: 'Bulk milk cooler',
+    image: '/images/gallery-screw-conveyor.webp',
+    alt: 'Inclined stainless steel screw conveyor with a drive motor',
+    label: 'Screw conveyor system',
   },
   {
-    image: '/images/home-gallery-storage-tank.webp',
-    alt: 'Stainless steel milk storage tank with a control unit',
-    label: 'Milk storage tank',
+    image: '/images/gallery-pneumatic-press.webp',
+    alt: 'Multi-station pneumatic press equipment with a stainless steel work surface',
+    label: 'Pneumatic press equipment',
   },
   {
-    image: '/images/home-gallery-milk-processing.webp',
-    alt: 'Milk processing equipment filling stainless steel containers',
-    label: 'Milk processing equipment',
+    image: '/images/gallery-sanitary-pumps.webp',
+    alt: 'Stainless steel sanitary pumps',
+    label: 'Sanitary process pumps',
   },
   {
-    image: '/images/home-gallery-pasteuriser.webp',
-    alt: 'Stainless steel milk pasteuriser and processing equipment',
-    label: 'Milk pasteuriser',
+    image: '/images/gallery-incline-conveyor.webp',
+    alt: 'Inclined industrial conveyor with a blue frame and green belt',
+    label: 'Inclined conveyor system',
   },
 ];
 
@@ -384,12 +447,316 @@ const illustrativeEquipmentImages = [
       'Illustrative equipment imagery only. It does not confirm product availability or a Unique Engineers installation.',
   },
   {
-    image: '/images/gallery-equipment-12.webp',
-    alt: 'Dairy processing facility with stainless steel tanks, pipes, and bottle conveyor',
-    label: 'Dairy processing facility',
-    sourceLabel: 'Illustrative dairy equipment',
+    image: '/images/gallery-shrink-tunnel.webp',
+    alt: 'Stainless steel shrink tunnel with conveyor rollers',
+    label: 'Shrink tunnel',
+    sourceLabel: 'User-supplied equipment imagery',
     description:
-      'Illustrative equipment imagery only. It does not confirm product availability or a Unique Engineers installation.',
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-liquid-filling-machine.webp',
+    alt: 'Liquid filling machine filling bottles on a conveyor',
+    label: 'Liquid filling machine',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-semi-automatic-filler.webp',
+    alt: 'Semi-automatic volumetric filling machine for bottles',
+    label: 'Semi-automatic filling machine',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-processing-line.webp',
+    alt: 'Stainless steel food processing line with conveyor and control panel',
+    label: 'Processing line',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-roller-conveyor.webp',
+    alt: 'Curved stainless steel roller conveyor',
+    label: 'Roller conveyor',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-door.webp',
+    alt: 'Stainless steel industrial door with a viewing window',
+    label: 'Stainless steel door',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-trolley.webp',
+    alt: 'Three-tier stainless steel trolley on castors',
+    label: 'Stainless steel trolley',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-crate-stand.webp',
+    alt: 'Stainless steel equipment stand',
+    label: 'Equipment stand',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-equipment-rack.webp',
+    alt: 'Freestanding stainless steel equipment rack',
+    label: 'Equipment rack',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-multi-tap-wash-basin.webp',
+    alt: 'Stainless steel multi-tap wash basin',
+    label: 'Multi-tap wash basin',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-sanitary-pipe-fittings.webp',
+    alt: 'Assorted stainless steel sanitary pipe fittings and clamps',
+    label: 'Sanitary pipe fittings',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-process-fittings.webp',
+    alt: 'Stainless steel process pipe fittings, connectors, and clamps',
+    label: 'Process fittings',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-sanitary-pumps.webp',
+    alt: 'Stainless steel sanitary pumps',
+    label: 'Sanitary pumps',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-open-top-process-tank.webp',
+    alt: 'Open-top stainless steel process tank on a frame',
+    label: 'Open-top process tank',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-process-tank.webp',
+    alt: 'Stainless steel process tank with a bottom outlet',
+    label: 'Stainless steel process tank',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-agitator-mixing-tank.webp',
+    alt: 'Stainless steel mixing tank with an agitator',
+    label: 'Agitator mixing tank',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-pneumatic-press.webp',
+    alt: 'Multi-station pneumatic press equipment with a stainless steel work surface',
+    label: 'Pneumatic press equipment',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-crate-washing-line.webp',
+    alt: 'Industrial crate washing line with conveyor',
+    label: 'Crate washing line',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-enclosed-washing-machine.webp',
+    alt: 'Enclosed stainless steel washing machine with conveyors',
+    label: 'Enclosed washing machine',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-wash-tank-conveyor.webp',
+    alt: 'Stainless steel wash tank with an inclined conveyor',
+    label: 'Wash tank conveyor',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-vertical-storage-vessel.webp',
+    alt: 'Vertical stainless steel storage vessel with access ladder',
+    label: 'Vertical storage vessel',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-motorized-mixing-vessel.webp',
+    alt: 'Stainless steel mixing vessel with a motorized agitator',
+    label: 'Motorized mixing vessel',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-horizontal-storage-vessel.webp',
+    alt: 'Horizontal stainless steel storage vessel',
+    label: 'Horizontal storage vessel',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-processing-facility.webp',
+    alt: 'Food processing facility with stainless steel tanks and pipework',
+    label: 'Processing facility',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-dairy-processing-area.webp',
+    alt: 'Dairy processing area with stainless steel equipment and a blue cooling unit',
+    label: 'Dairy processing area',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-storage-bins.webp',
+    alt: 'Row of stainless steel storage bins',
+    label: 'Stainless steel storage bins',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-cabinet.webp',
+    alt: 'Stainless steel cabinet with multiple individual compartments',
+    label: 'Stainless steel cabinet',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-wash-station.webp',
+    alt: 'Stainless steel wash station with taps and hanging hooks',
+    label: 'Stainless steel wash station',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-worktable.webp',
+    alt: 'Stainless steel worktable with a lower support frame',
+    label: 'Stainless steel worktable',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-stainless-rack.webp',
+    alt: 'Low stainless steel rack with parallel support rails',
+    label: 'Stainless steel rack',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-crate-rack.webp',
+    alt: 'Stainless steel crate rack with a blue plastic crate',
+    label: 'Crate rack',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-flatbed-trolley.webp',
+    alt: 'Stainless steel flatbed trolley with a push handle',
+    label: 'Flatbed trolley',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-platform-trolley.webp',
+    alt: 'Stainless steel platform trolley with end rails and castors',
+    label: 'Platform trolley',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-mobile-process-tub.webp',
+    alt: 'Stainless steel rectangular process tub on castors',
+    label: 'Mobile process tub',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-mobile-cage-rack.webp',
+    alt: 'Tall stainless steel cage rack on castors',
+    label: 'Mobile cage rack',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-incline-conveyor.webp',
+    alt: 'Inclined industrial conveyor with a blue frame and green belt',
+    label: 'Incline conveyor',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-screw-conveyor.webp',
+    alt: 'Inclined stainless steel screw conveyor with a drive motor',
+    label: 'Screw conveyor',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-curved-belt-conveyor.webp',
+    alt: 'Curved conveyor with a blue belt and stainless steel frame',
+    label: 'Curved belt conveyor',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
+  },
+  {
+    image: '/images/gallery-processing-workstation.webp',
+    alt: 'Stainless steel processing table with attached stools',
+    label: 'Processing workstation',
+    sourceLabel: 'User-supplied equipment imagery',
+    description:
+      'User-supplied illustrative imagery; it does not confirm product availability or a Unique Engineers installation.',
   },
 ];
 
@@ -450,8 +817,25 @@ const blogArticles = [
     title: 'What to consider when planning dairy equipment',
     excerpt:
       'A proposed checklist of questions to clarify before comparing dairy equipment categories.',
-    image: '/images/dairy-processing.jpg',
-    alt: 'Stainless steel dairy processing equipment',
+    image: '/images/gallery-stainless-process-tank.webp',
+    alt: 'Stainless steel process tank with a bottom outlet',
+    relatedImages: [
+      {
+        image: '/images/gallery-processing-line.webp',
+        alt: 'Stainless steel food processing line with conveyor and control panel',
+        label: 'Processing line',
+      },
+      {
+        image: '/images/gallery-crate-washing-line.webp',
+        alt: 'Stainless steel industrial washing machine with a conveyor line',
+        label: 'Washing equipment',
+      },
+      {
+        image: '/images/gallery-sanitary-pumps.webp',
+        alt: 'Stainless steel sanitary pumps',
+        label: 'Sanitary process pumps',
+      },
+    ],
     introduction:
       'This proposed article offers general prompts for preparing a dairy equipment enquiry. It does not describe confirmed Unique Engineers products or services.',
     sections: [
@@ -475,56 +859,21 @@ const blogArticles = [
       },
     ],
   },
-  {
-    slug: 'milking-workflow-planning',
-    title: 'Planning a milking workflow',
-    excerpt:
-      'A proposed guide to mapping routine questions before discussing milking equipment and layouts.',
-    image: '/images/milking-parlour.jpg',
-    alt: 'Dairy cattle in a milking parlour',
-    introduction:
-      'This proposed topic suggests questions a farm may wish to raise when discussing a milking workflow. It is general planning content, not a description of a confirmed company installation.',
-    sections: [
-      {
-        heading: 'Map the sequence of work',
-        paragraphs: [
-          'Describe the main steps in the routine and where people, animals, and equipment need to move. Use that description to explain what you want a supplier to assess.',
-        ],
-      },
-      {
-        heading: 'Discuss the site and layout',
-        paragraphs: [
-          'Bring questions about available space, access, utilities, and cleaning routines to the conversation. Confirm the suitability of any proposed equipment or arrangement for the specific site.',
-        ],
-      },
-      {
-        heading: 'Confirm what is included',
-        paragraphs: [
-          'Ask the company to explain which equipment and support, if any, are included in a proposal. Do not assume service coverage, availability, or specifications without confirmation.',
-        ],
-      },
-    ],
-  },
 ];
 
 const IMAGE_DIMENSIONS = {
-  '/images/dairy-cattle.jpg': { width: 1200, height: 800 },
   '/images/dairy-processing.jpg': { width: 1600, height: 1067 },
-  '/images/milking-machine.jpg': { width: 960, height: 1434 },
-  '/images/milking-parlour.jpg': { width: 960, height: 641 },
   '/images/unique-engineers-profile.webp': { width: 768, height: 1086 },
   '/images/equipment-catalogue-01.webp': { width: 768, height: 1086 },
   '/images/equipment-catalogue-02.webp': { width: 768, height: 1086 },
   '/images/equipment-catalogue-03.webp': { width: 768, height: 1086 },
   '/images/equipment-catalogue-04.webp': { width: 768, height: 1086 },
   '/images/company-overview-clients.webp': { width: 768, height: 1086 },
-  '/images/about-dairy-processing-workflow.webp': { width: 1152, height: 768 },
-  '/images/products-banner.webp': { width: 2048, height: 768 },
-  '/images/gallery-banner.webp': { width: 2048, height: 768 },
-  '/images/services-banner.webp': { width: 2048, height: 768 },
-  '/images/blog-banner.webp': { width: 2048, height: 768 },
-  '/images/home-about-processing.webp': { width: 1365, height: 768 },
-  '/images/home-hero-banner.webp': { width: 2048, height: 768 },
+  '/images/about-showcase-banner.webp': { width: 1672, height: 941 },
+  '/images/interior-pages-banner.webp': { width: 2048, height: 768 },
+  '/images/services-showcase-banner.webp': { width: 1365, height: 768 },
+  '/images/blog-showcase-banner.webp': { width: 1365, height: 768 },
+  '/images/home-hero-banner.webp': { width: 1344, height: 756 },
   '/images/home-product-dairy-processing.webp': { width: 1152, height: 768 },
   '/images/home-product-filling-line.webp': { width: 1365, height: 768 },
   '/images/home-product-crate-washer.webp': { width: 1152, height: 768 },
@@ -544,7 +893,45 @@ const IMAGE_DIMENSIONS = {
   '/images/gallery-equipment-09.webp': { width: 1152, height: 768 },
   '/images/gallery-equipment-10.webp': { width: 1152, height: 768 },
   '/images/gallery-equipment-11.webp': { width: 1152, height: 768 },
-  '/images/gallery-equipment-12.webp': { width: 1365, height: 768 },
+  '/images/gallery-shrink-tunnel.webp': { width: 1536, height: 1024 },
+  '/images/gallery-liquid-filling-machine.webp': { width: 1536, height: 1024 },
+  '/images/gallery-semi-automatic-filler.webp': { width: 1536, height: 1024 },
+  '/images/gallery-processing-line.webp': { width: 1536, height: 1024 },
+  '/images/gallery-roller-conveyor.webp': { width: 1536, height: 1024 },
+  '/images/gallery-stainless-door.webp': { width: 1024, height: 1536 },
+  '/images/gallery-stainless-trolley.webp': { width: 1536, height: 1024 },
+  '/images/gallery-crate-stand.webp': { width: 1536, height: 1024 },
+  '/images/gallery-equipment-rack.webp': { width: 1231, height: 1277 },
+  '/images/gallery-multi-tap-wash-basin.webp': { width: 1536, height: 1024 },
+  '/images/gallery-sanitary-pipe-fittings.webp': { width: 1536, height: 1024 },
+  '/images/gallery-process-fittings.webp': { width: 1152, height: 864 },
+  '/images/gallery-sanitary-pumps.webp': { width: 1152, height: 864 },
+  '/images/gallery-open-top-process-tank.webp': { width: 1152, height: 864 },
+  '/images/gallery-stainless-process-tank.webp': { width: 1152, height: 864 },
+  '/images/gallery-agitator-mixing-tank.webp': { width: 1152, height: 864 },
+  '/images/gallery-pneumatic-press.webp': { width: 1152, height: 864 },
+  '/images/gallery-crate-washing-line.webp': { width: 1152, height: 864 },
+  '/images/gallery-enclosed-washing-machine.webp': { width: 1152, height: 864 },
+  '/images/gallery-wash-tank-conveyor.webp': { width: 1152, height: 864 },
+  '/images/gallery-vertical-storage-vessel.webp': { width: 1152, height: 864 },
+  '/images/gallery-motorized-mixing-vessel.webp': { width: 1152, height: 864 },
+  '/images/gallery-horizontal-storage-vessel.webp': { width: 1152, height: 864 },
+  '/images/gallery-processing-facility.webp': { width: 1152, height: 864 },
+  '/images/gallery-dairy-processing-area.webp': { width: 1152, height: 864 },
+  '/images/gallery-stainless-storage-bins.webp': { width: 1152, height: 864 },
+  '/images/gallery-stainless-cabinet.webp': { width: 1152, height: 864 },
+  '/images/gallery-stainless-wash-station.webp': { width: 1152, height: 864 },
+  '/images/gallery-stainless-worktable.webp': { width: 1152, height: 864 },
+  '/images/gallery-stainless-rack.webp': { width: 1152, height: 864 },
+  '/images/gallery-crate-rack.webp': { width: 1152, height: 864 },
+  '/images/gallery-flatbed-trolley.webp': { width: 1152, height: 864 },
+  '/images/gallery-platform-trolley.webp': { width: 1152, height: 864 },
+  '/images/gallery-mobile-process-tub.webp': { width: 1152, height: 864 },
+  '/images/gallery-mobile-cage-rack.webp': { width: 1152, height: 864 },
+  '/images/gallery-incline-conveyor.webp': { width: 1152, height: 864 },
+  '/images/gallery-screw-conveyor.webp': { width: 1152, height: 864 },
+  '/images/gallery-curved-belt-conveyor.webp': { width: 1152, height: 864 },
+  '/images/gallery-processing-workstation.webp': { width: 1152, height: 864 },
 };
 
 const routeMetadata = {
@@ -579,14 +966,14 @@ const routeMetadata = {
   [ROUTES.gallery]: {
     title: 'Dairy Equipment Gallery | Unique Engineers',
     description:
-      'View illustrative dairy equipment and farm imagery. Images are not presented as Unique Engineers installations or customer projects.',
+      'View illustrative dairy processing equipment imagery. Images are not presented as Unique Engineers installations or customer projects.',
     robots: 'index,follow',
     openGraphType: 'website',
   },
   [ROUTES.blog]: {
     title: 'Dairy Equipment Insights | Unique Engineers',
     description:
-      'Browse proposed topics on dairy equipment and milking workflow planning. Drafts are subject to review before publication.',
+      'Browse proposed topics on dairy equipment. Drafts are subject to review before publication.',
     robots: 'index,follow',
     openGraphType: 'website',
   },
@@ -604,11 +991,6 @@ const articleMetadata = {
     title: 'Planning Dairy Equipment | Unique Engineers',
     description:
       'Proposed checklist of questions to consider before comparing dairy equipment. This draft is not confirmed company guidance.',
-  },
-  'milking-workflow-planning': {
-    title: 'Planning a Milking Workflow | Unique Engineers',
-    description:
-      'Proposed prompts for mapping a milking workflow before a supplier discussion. This draft is not a confirmed company installation.',
   },
 };
 
@@ -683,7 +1065,7 @@ function Logo({ light = false }) {
   );
 }
 
-function FallbackImage({ src, alt, loading = 'lazy' }) {
+function FallbackImage({ src, alt, loading = 'lazy', fetchPriority }) {
   const [unavailable, setUnavailable] = useState(false);
   const dimensions = IMAGE_DIMENSIONS[src] || {};
 
@@ -705,6 +1087,8 @@ function FallbackImage({ src, alt, loading = 'lazy' }) {
       src={src}
       alt={alt}
       loading={loading}
+      decoding="async"
+      fetchPriority={fetchPriority}
       width={dimensions.width}
       height={dimensions.height}
       onError={() => setUnavailable(true)}
@@ -968,8 +1352,9 @@ function HomePage() {
         >
           <FallbackImage
             src="/images/home-hero-banner.webp"
-            alt="Company-provided dairy and food processing banner featuring machinery, client logos, and contact details."
+            alt="Unique Engineers banner featuring stainless steel dairy and food processing equipment, industries served, and contact details."
             loading="eager"
+            fetchPriority="high"
           />
         </section>
 
@@ -1041,8 +1426,8 @@ function HomePage() {
             </div>
             <figure className="intro-image">
               <FallbackImage
-                src="/images/home-about-processing.webp"
-                alt="Stainless steel dairy-processing tanks, pipework and milk bottles on a conveyor in a processing facility."
+                src="/images/gallery-processing-line.webp"
+                alt="Stainless steel food processing line with conveyor and control panel"
               />
             </figure>
           </div>
@@ -1140,14 +1525,6 @@ function HomePage() {
                 Explore the topic <ArrowUpRight size={17} />
               </span>
             </Link>
-            <Link className="insight-card insight-card--blue" to={ROUTES.blog}>
-              <span className="insight-card__meta">Proposed topic</span>
-              <h3>Planning a milking workflow</h3>
-              <p>Draft topic — subject to review before publication.</p>
-              <span className="insight-card__read">
-                Explore the topic <ArrowUpRight size={17} />
-              </span>
-            </Link>
           </div>
         </section>
 
@@ -1217,6 +1594,7 @@ function PageIntro({ eyebrow, title, description, bannerImage, children }) {
               src={bannerImage.src}
               alt={bannerImage.alt}
               loading="eager"
+              fetchPriority="high"
             />
           </figure>
         </section>
@@ -1264,16 +1642,16 @@ function AboutPage() {
       title="About Unique Engineers"
       description={`${COMPANY_INFO.name} is ${COMPANY_INFO.businessSummary}, based in ${COMPANY_INFO.locationShort}.`}
       bannerImage={{
-        src: '/images/about-dairy-processing-workflow.webp',
-        alt: 'Infographic illustrating a 12-step dairy process from milk reception through cooling, storage, packing and finished dairy products.',
+        src: '/images/about-showcase-banner.webp',
+        alt: 'Unique Engineers banner featuring stainless steel food-processing equipment and machinery.',
       }}
     >
       <div className="about-page">
         <section className="container about-overview">
           <div className="about-overview__image">
             <FallbackImage
-              src="/images/dairy-processing.jpg"
-              alt="Stainless steel dairy processing equipment"
+              src="/images/gallery-crate-washing-line.webp"
+              alt="Stainless steel industrial washing machine with a conveyor line"
             />
           </div>
           <div className="about-overview__copy">
@@ -1499,8 +1877,8 @@ function ProductsPage() {
       title="Explore dairy equipment categories."
       description="Browse proposed categories and enquire directly to confirm whether they are offered."
     bannerImage={{
-      src: '/images/products-banner.webp',
-      alt: 'Promotional dairy and food processing banner featuring stainless steel machinery, a milk packaging line, and equipment categories.',
+      src: '/images/interior-pages-banner.webp',
+      alt: 'Unique Engineers banner featuring stainless steel processing machinery and industries served.',
       layout: 'wide',
       caption:
         'Promotional artwork supplied for display; product availability and capabilities must be confirmed directly.',
@@ -1514,7 +1892,7 @@ function ProductsPage() {
           <p>
             <strong>Catalogue confirmation required.</strong> Categories and
             availability are proposed and must be confirmed by Unique
-            Engineers. Images are illustrative dairy and farm photography,
+            Engineers. Images are illustrative dairy processing equipment,
             not confirmation of a specific product.
           </p>
         </div>
@@ -1585,8 +1963,8 @@ function ServicesPage() {
       title="Potential support for your next step."
       description="These service categories are proposed ideas, not confirmed offerings. Contact Unique Engineers to verify availability and scope."
       bannerImage={{
-        src: '/images/services-banner.webp',
-        alt: 'Promotional food and dairy processing banner with stainless steel machinery, product categories, client names, and company contact details.',
+        src: '/images/services-showcase-banner.webp',
+        alt: 'Unique Engineers banner featuring stainless steel dairy processing equipment and product displays.',
         layout: 'wide',
         caption:
           'Promotional artwork supplied for display; please confirm services and product details directly.',
@@ -1707,8 +2085,8 @@ function GalleryPage() {
       title="Dairy equipment, up close."
       description="Browse illustrative dairy equipment imagery and company-supplied brochure pages. Confirm current product details and availability directly with Unique Engineers."
       bannerImage={{
-        src: '/images/gallery-banner.webp',
-        alt: 'Promotional dairy and food processing banner featuring the Unique Engineers brand, processing machinery, illustrated product categories, and dairy scenes.',
+        src: '/images/interior-pages-banner.webp',
+        alt: 'Unique Engineers banner featuring stainless steel processing machinery and industries served.',
         layout: 'wide',
         caption:
           'Promotional artwork supplied for display; product availability and capabilities must be confirmed directly.',
@@ -1835,8 +2213,8 @@ function BlogPage() {
       title="Ideas for your next equipment conversation."
       description="Browse proposed educational topics. These drafts are not published company guidance or a record of Unique Engineers projects."
       bannerImage={{
-        src: '/images/blog-banner.webp',
-        alt: 'Illustrative banner with Unique Engineers branding, dairy products and stainless steel food-processing equipment.',
+        src: '/images/blog-showcase-banner.webp',
+        alt: 'Unique Engineers banner featuring stainless steel dairy processing equipment and product displays.',
         layout: 'wide',
         caption:
           'Illustrative food and dairy processing artwork; the listed article topics are proposed drafts.',
@@ -1910,6 +2288,23 @@ function BlogArticlePage() {
             Engineers installation or customer project.
           </figcaption>
         </figure>
+        {article.relatedImages?.length > 0 && (
+          <section className="blog-article__gallery-section">
+            <h2>More equipment examples</h2>
+            <p>
+              Illustrative machinery images; confirm product details and
+              availability directly with Unique Engineers.
+            </p>
+            <div className="blog-article__gallery">
+              {article.relatedImages.map((item) => (
+                <figure key={item.image}>
+                  <FallbackImage src={item.image} alt={item.alt} />
+                  <figcaption>{item.label}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
         <div className="blog-article__sections">
           {article.sections.map((section) => (
             <section key={section.heading}>
@@ -1952,8 +2347,8 @@ function ContactPage() {
       title="Let’s talk about your requirements."
       description="Contact Unique Engineers about food processing machinery, dairy processing machinery and industrial equipment."
       bannerImage={{
-        src: '/images/services-banner.webp',
-        alt: 'Unique Engineers promotional banner showing food and dairy processing machinery, client names, and company contact information.',
+        src: '/images/interior-pages-banner.webp',
+        alt: 'Unique Engineers banner featuring stainless steel processing machinery and industries served.',
         layout: 'wide',
         caption:
           'Promotional artwork supplied for display; contact options are listed below.',
