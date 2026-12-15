@@ -53,28 +53,24 @@ Route-specific titles, descriptions, robots directives, Open Graph title/descrip
 
 ## Hostinger configuration
 
-- No active `.htaccess` was created or changed. The actual Hostinger server type and existing redirect rules are unknown.
-- The following is an **optional example only, not active configuration**. Use it only after confirming Apache/LiteSpeed-compatible `.htaccess`, the deployment root, existing redirects, and any API or special paths in hPanel. Preserve and review existing rules; do not replace a live `.htaccess` blindly.
+- Added `public/.htaccess` for root-deployed Vite SPA builds. It preserves existing files and directories, leaves missing asset-like requests as 404s, and falls back to `index.html` for client-side routes.
+- The production build copies this file to the build root. The Hostinger upload archive should place the build contents directly in `public_html` (or the configured document root), not inside an extra `dist` folder.
+- This rule has not been tested on the live Hostinger account. Confirm Apache/LiteSpeed compatibility, the deployment root, existing redirects, and any API or special paths in hPanel. Preserve and review any existing live `.htaccess`; do not overwrite it blindly.
 
 ```apache
-# OPTIONAL EXAMPLE ONLY — root-deployed Vite SPA after Hostinger verification.
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Preserve existing files and directories.
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # Keep missing asset-like paths as 404s instead of returning index.html.
   RewriteRule \.(avif|bmp|css|eot|gif|ico|jpe?g|js|mjs|json|map|mp4|pdf|png|svg|ttf|txt|wasm|webm|webmanifest|webp|woff2?|xml)$ - [L,NC]
-
-  # Add confirmed API and provider-specific exclusions before this fallback.
   RewriteRule ^ index.html [L]
 </IfModule>
 ```
 
-This example has not been installed or tested on Hostinger. Confirm redirect ordering, API paths, HTTPS behavior, and whether the domain is deployed at the root or a subdirectory before using it. A subdirectory deployment also needs a matching Vite `base` and router configuration.
+Confirm redirect ordering, API paths, HTTPS behavior, and whether the domain is deployed at the root or a subdirectory before relying on these rules. A subdirectory deployment also needs a matching Vite `base` and router configuration.
 
 ## Image and heading adjustments
 
@@ -103,7 +99,7 @@ This example has not been installed or tested on Hostinger. Confirm redirect ord
 | Contact links | PASS | Phone, WhatsApp, and Google Maps hrefs matched the configured details. External calls/messages were not initiated. |
 | Browser console/runtime | PASS | No console or runtime errors during normal production-preview route checks. Expected errors occurred only while deliberately blocking images. |
 | `robots.txt` | PASS | Local production preview returned HTTP 200 with the generic allow-all rule. |
-| Hostinger/live deployment behavior | NOT TESTED | No hPanel or live deployment access; `.htaccess` remains inactive. |
+| Hostinger/live deployment behavior | NOT TESTED | The package includes `.htaccess`; no hPanel or live deployment access was available to verify live rewrite behavior. |
 | Lighthouse/Core Web Vitals | NOT TESTED | No Lighthouse run was available; no performance score is claimed. |
 
 ## PENDING OWNER CONFIRMATION
