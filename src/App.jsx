@@ -1051,14 +1051,14 @@ function Logo({ light = false }) {
     >
       <img
         className="brand__image"
-        src="/images/unique-engineers-logo.webp"
+        src="/images/unique-engineers-round-logo.webp"
         alt=""
-        width="768"
-        height="768"
+        width="1254"
+        height="1254"
         decoding="async"
       />
       <span className="brand__copy" aria-hidden="true">
-        <strong>UNIQUE</strong>
+        <strong>Unique</strong>
         <span>ENGINEERS</span>
       </span>
     </Link>
