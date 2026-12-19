@@ -54,7 +54,7 @@ export const COMPANY_INFO = {
       { display: '+91 83318 65737', href: 'tel:+918331865737' },
     ],
     whatsappNumber: '917032215818',
-    website: 'http://www.uniqueengineersrjy.com/',
+    website: 'https://www.uniqueengineersrjy.com/',
     websiteDisplay: 'www.uniqueengineersrjy.com',
     email: 'info.uniqueengineers@gmail.com',
   },

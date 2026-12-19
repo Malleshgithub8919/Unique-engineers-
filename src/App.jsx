@@ -1042,6 +1042,20 @@ function upsertMetaTag(attribute, key, content) {
   matches.slice(1).forEach((duplicate) => duplicate.remove());
 }
 
+function upsertLinkTag(rel, href) {
+  const matches = Array.from(document.head.querySelectorAll(`link[rel="${rel}"]`));
+  const tag = matches[0] || document.createElement('link');
+
+  tag.setAttribute('rel', rel);
+  tag.setAttribute('href', href);
+
+  if (matches.length === 0) {
+    document.head.appendChild(tag);
+  }
+
+  matches.slice(1).forEach((duplicate) => duplicate.remove());
+}
+
 function Logo({ light = false }) {
   return (
     <Link
@@ -2526,16 +2540,30 @@ export default function App() {
 
   useEffect(() => {
     const metadata = getPageMetadata(location.pathname);
+    const normalizedPath = location.pathname.replace(/\/+$/, '') || '/';
+    const canonicalUrl =
+      normalizedPath === '/'
+        ? 'https://www.uniqueengineersrjy.com/'
+        : `https://www.uniqueengineersrjy.com${normalizedPath}`;
+    const socialImage =
+      'https://www.uniqueengineersrjy.com/images/unique-engineers-round-logo.webp';
 
     document.title = metadata.title;
+    upsertLinkTag('canonical', canonicalUrl);
     upsertMetaTag('name', 'description', metadata.description);
     upsertMetaTag('name', 'robots', metadata.robots);
+    upsertMetaTag('property', 'og:locale', 'en_IN');
+    upsertMetaTag('property', 'og:site_name', 'Unique Engineers');
     upsertMetaTag('property', 'og:title', metadata.title);
     upsertMetaTag('property', 'og:description', metadata.description);
     upsertMetaTag('property', 'og:type', metadata.openGraphType);
+    upsertMetaTag('property', 'og:url', canonicalUrl);
+    upsertMetaTag('property', 'og:image', socialImage);
     upsertMetaTag('name', 'twitter:card', 'summary');
     upsertMetaTag('name', 'twitter:title', metadata.title);
     upsertMetaTag('name', 'twitter:description', metadata.description);
+    upsertMetaTag('name', 'twitter:url', canonicalUrl);
+    upsertMetaTag('name', 'twitter:image', socialImage);
   }, [location.pathname]);
 
   return (
