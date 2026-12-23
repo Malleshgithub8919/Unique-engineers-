@@ -1,5 +1,16 @@
 # Phase 7.2 SEO and Hostinger Notes
 
+## Current Google rendering audit (2026-12-23)
+
+This update supersedes earlier live-domain and rendering assumptions in the historical notes below.
+
+- The live homepage, `robots.txt`, and `sitemap.xml` returned HTTP 200. The canonical and sitemap use the `www` host; both `www` and non-`www` currently return 200. No `X-Robots-Tag` header or homepage `noindex` directive was observed.
+- The live `Google-InspectionTool` user-agent received HTTP 200 for the homepage and its JavaScript and CSS assets. The HTML has crawlable metadata but an empty React root; homepage text appears only after client-side JavaScript runs.
+- Normal browser rendering of the live homepage succeeded without JavaScript errors. A generic `Googlebot` user-agent probe received HTTP 403 for `/` while the JavaScript and `robots.txt` returned 200. This probe does not establish that verified Googlebot requests are blocked; verify the request/IP against Hostinger's security logs before changing bot rules.
+- The production build now prerenders the homepage into `dist/index.html` and hydrates that markup in the browser. The production preview contains the homepage text in the initial HTML; mobile rendering at 390 px and client-side navigation were verified with no browser console errors or failed first-party resources.
+- The prerender fix is **not deployed**. Upload the contents of `dist` to the Hostinger document root, preserving the existing `.htaccess`, then recheck the deployed response and use Search Console's Live Test again.
+- Ask Hostinger to review its WAF/anti-bot logs for verified Googlebot and Google-InspectionTool requests. If verified Googlebot is blocked, allow it only through the provider's verified-bot controls or authenticated Google IP ranges; do not allow requests based only on a spoofable user-agent string or disable security globally.
+
 ## Inspection
 
 - The project directory is not a Git repository, so Git status and a Git diff are unavailable.
